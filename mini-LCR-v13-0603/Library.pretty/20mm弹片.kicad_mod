@@ -1,0 +1,109 @@
+(footprint "20mm弹片"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 1.5 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8c3ad347-9e84-4203-a3b0-1752fc29a247")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "20mm弹片"
+		(at 1.5 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "12eb242e-46ea-4f81-87f2-25fd0af9a4ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 1.5 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78d92489-6f76-4e19-9ac3-49c6d5a02e64")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 1.5 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c896758-2f27-40c8-9c83-8630f649cf31")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 1.5 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81a264b3-30f6-43d5-acff-84dfc5cb27f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_text user "${REFERENCE}"
+		(at 1.5 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4b7789a8-26f3-4b59-b467-8b525e2b788f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -6.5 0)
+		(size 7 3)
+		(drill oval 5 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1640419948)
+		(uuid "5f7ea7a3-f28a-40a6-ad33-c32762541fc3")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 8 3)
+		(drill oval 5 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1640419948)
+		(uuid "d078e4c2-43ea-4672-8e73-f761a7933b64")
+	)
+	(pad "1" thru_hole roundrect
+		(at 6.5 0)
+		(size 7 3)
+		(drill oval 5 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1640419948)
+		(uuid "194e5193-58e9-4a81-8168-827d20fc919e")
+	)
+)
